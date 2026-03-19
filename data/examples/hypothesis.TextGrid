@@ -1,0 +1,80 @@
+File type = "ooTextFile"
+Object class = "TextGrid"
+
+xmin = 0 
+xmax = 0.75 
+tiers? <exists> 
+size = 2 
+item []: 
+    item [1]:
+        class = "IntervalTier" 
+        name = "phones" 
+        xmin = 0 
+        xmax = 0.75 
+        intervals: size = 10 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.055 
+            text = "sil" 
+        intervals [2]:
+            xmin = 0.055 
+            xmax = 0.118 
+            text = "DH" 
+        intervals [3]:
+            xmin = 0.118 
+            xmax = 0.19 
+            text = "AH" 
+        intervals [4]:
+            xmin = 0.19 
+            xmax = 0.248 
+            text = "K" 
+        intervals [5]:
+            xmin = 0.248 
+            xmax = 0.405 
+            text = "AE" 
+        intervals [6]:
+            xmin = 0.405 
+            xmax = 0.447 
+            text = "T" 
+        intervals [7]:
+            xmin = 0.447 
+            xmax = 0.522 
+            text = "S" 
+        intervals [8]:
+            xmin = 0.522 
+            xmax = 0.608 
+            text = "AE" 
+        intervals [9]:
+            xmin = 0.608 
+            xmax = 0.685 
+            text = "T" 
+        intervals [10]:
+            xmin = 0.685 
+            xmax = 0.75 
+            text = "sil" 
+    item [2]:
+        class = "IntervalTier" 
+        name = "words" 
+        xmin = 0 
+        xmax = 0.75 
+        intervals: size = 5 
+        intervals [1]:
+            xmin = 0 
+            xmax = 0.055 
+            text = "sil" 
+        intervals [2]:
+            xmin = 0.055 
+            xmax = 0.19 
+            text = "the" 
+        intervals [3]:
+            xmin = 0.19 
+            xmax = 0.447 
+            text = "cat" 
+        intervals [4]:
+            xmin = 0.447 
+            xmax = 0.685 
+            text = "sat" 
+        intervals [5]:
+            xmin = 0.685 
+            xmax = 0.75 
+            text = "sil" 

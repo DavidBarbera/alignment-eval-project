@@ -1,0 +1,77 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Demo",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.main",
+            "args": ["--demo"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Evaluate Phones",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.main",
+            "args": [
+                "--ref", "${workspaceFolder}/data/examples/reference.TextGrid",
+                "--hyp", "${workspaceFolder}/data/examples/hypothesis.TextGrid",
+                "--tier", "phones"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Evaluate Words",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.main",
+            "args": [
+                "--ref", "${workspaceFolder}/data/examples/reference.TextGrid",
+                "--hyp", "${workspaceFolder}/data/examples/hypothesis.TextGrid",
+                "--tier", "words"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        },
+        {
+            "name": "Evaluate (Pick Files)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "src.main",
+            "args": [
+                "--ref", "${input:refFile}",
+                "--hyp", "${input:hypFile}",
+                "--tier", "${input:tierName}"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true
+        }
+    ],
+    "inputs": [
+        {
+            "id": "refFile",
+            "type": "promptString",
+            "description": "Path to reference TextGrid",
+            "default": "data/reference.TextGrid"
+        },
+        {
+            "id": "hypFile",
+            "type": "promptString",
+            "description": "Path to hypothesis TextGrid",
+            "default": "data/hypothesis.TextGrid"
+        },
+        {
+            "id": "tierName",
+            "type": "promptString",
+            "description": "Tier name to evaluate",
+            "default": "phones"
+        }
+    ]
+}

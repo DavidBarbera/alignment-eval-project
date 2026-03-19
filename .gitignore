@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs (keep structure, ignore generated content)
+outputs/logs/*.log
+outputs/reports/*.txt
+outputs/reports/*.csv
+
+# Data (keep examples, ignore user data)
+data/*.TextGrid
+!data/examples/
